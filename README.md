@@ -167,7 +167,7 @@ Interested in:
 
 **Location:** Coimbatore, Tamil Nadu, India
 
-**Email:** prakashdivya270385@gmail.com.
+**Email:** prakashdivya270385@gmail.com
 
 Feel free to connect with me for PHP development, website projects and freelance opportunities.
 
